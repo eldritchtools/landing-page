@@ -39,7 +39,6 @@ export default async function Page() {
 
                     <div style={{ display: "flex", flexDirection: "column", fontSize: "0.875rem", alignItems: "center", gap: "1rem" }}>
                         <span>Hi! I&apos;m Eld. I make free, accessible web tools for games. I also stream no-commentary gameplay of whatever I&apos;m playing from time to time.</span>
-                        <span>If you’ve found my tools useful and would like to support me, consider checking out my ko-fi or other socials.</span>
                         <SocialLinks />
                     </div>
 

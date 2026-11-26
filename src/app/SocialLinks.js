@@ -66,7 +66,7 @@ export default async function SocialLinks() {
             <DiscordIcon />
             <YoutubeIcon />
             <XIcon />
-            <KoFiButton />
+            {/* <KoFiButton /> */}
         </div>
     );
 }
